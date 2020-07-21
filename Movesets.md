@@ -24,6 +24,6 @@ This setting will randomize moves with the following probabilities:
 The following cases count as "Good Damaging Moves":
 
 * Moves with at least 100 effective base power
-* Moves with at least 50 effective base power and 90 accuracy
+* Moves with at least 50 effective base power and at least 90 accuracy
 
 where "effective base power" is the move's base power multiplied by its average hit count.
