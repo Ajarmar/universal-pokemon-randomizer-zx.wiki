@@ -128,6 +128,7 @@ Following are the evolutions that are changed by this setting, listed by game.
 | Graveler   | Golem      | Trade                 | Level 37              |
 | Machoke    | Machamp    | Trade                 | Level 37              |
 | Slowpoke   | Slowking   | Trade w/ King's Rock  | Water Stone           |
+| Magneton   | Magnezone  | Level in Mt. Coronet  | Level 40              |
 | Haunter    | Gengar     | Trade                 | Level 37              |
 | Onix       | Steelix    | Trade w/ Metal Coat   | Level w/ Metal Coat   |
 | Rhydon     | Rhyperior  | Trade w/ Protector    | Level w/ Protector    |
