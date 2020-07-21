@@ -180,7 +180,7 @@ Following are the evolutions that are changed by this setting, listed by game.
 | Bonsly    | Sudowoodo  | Level w/ Mimic learnt        | Level 17 (BW) / Level 33 (BW2) |
 | Mime Jr.  | Mr. Mime   | Level w/ Mimic learnt        | Level 18 (BW) / Level 15 (BW2) |
 
-### X/Y/OR/AS
+### X/Y/Omega Ruby/Alpha Sapphire
 
 **Always changed:**
 
@@ -225,7 +225,7 @@ Following are the evolutions that are changed by this setting, listed by game.
 | Bonsly    | Sudowoodo  | Level w/ Mimic learnt        | Level 15   |
 | Mime Jr.  | Mr. Mime   | Level w/ Mimic learnt        | Level 15   |
 
-### S/M/US/UM
+### Sun/Moon/Ultra Sun/Ultra Moon
 
 **Always changed:**
 
