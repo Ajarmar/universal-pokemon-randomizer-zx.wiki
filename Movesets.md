@@ -19,9 +19,9 @@ This setting will randomize moves with the following probabilities:
 * 20% Pokemon's second type
 * 60% Random
 
-## Force % of Good Damaging Moves
+## Good Damaging Moves
 
-The following cases count as "Good Damaging Moves":
+When using the "Force % of Good Damaging Moves" option, the following cases count as "Good Damaging Moves":
 
 * Moves with at least 100 effective base power
 * Moves with at least 50 effective base power and at least 90 accuracy
