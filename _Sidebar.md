@@ -6,4 +6,6 @@
 
 ***
 
-Other thing
+[**Movesets**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Movesets)
+* [Random (preferring same type)](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Movesets#random-preferring-same-type)
+* [Good Damaging Moves](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Movesets#good-damaging-moves)
