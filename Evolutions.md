@@ -290,3 +290,20 @@ Following are the evolutions that are changed by this setting, listed by game.
 | Mime Jr.            | Mr. Mime   | Level w/ Mimic learnt        | Level 15   |
 | Steenee             | Tsareena   | Level w/ Stomp learnt        | Level 29   |
 | Poipole (USUM only) | Naganadel  | Level w/ Dragon Pulse learnt | Level 45   |
+
+## Make Evolutions Easier
+
+In addition to lowering level evolutions, this setting also affects the following Pokemon:
+
+**Always changed:**
+
+* Inkay's evolution no longer requires that the console be held upside down.
+
+**Only in Sun/Moon:**
+
+* All Pokemon that normally evolve by levelling up in Vast Poni Canyon also evolve at level 35, in addition to their regular evolution method. This affects Magneton, Nosepass and Charjabug.
+* Crabrawler also evolves at level 35, in addition to its regular evolution method.
+
+**Only if Wild Pokemon are randomized:**
+
+* Pokemon that evolve by having another specific Pokemon in the party now evolve at level 35 instead. This affects Mantyke, and if "Change Impossible Evolutions" is used, Shelmet and Karrablast.
