@@ -1,2 +1,2 @@
-*  Change Impossible Evolutions
-    * [Red/Blue/Yellow](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#redblueyellow)
+Evolutions
+* [Change Impossible Evolutions](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#change-impossible-evolutions)
