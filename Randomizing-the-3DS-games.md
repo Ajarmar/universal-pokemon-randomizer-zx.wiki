@@ -51,9 +51,9 @@ This will walk you through how to randomize a game and play it on the Citra emul
 5. Because Universal Pokemon Randomizer ZX only supports the original v1.0 versions of the games at the time of this writing, you'll need to delete your game updates from Citra to ensure the randomizer works properly. Unfortunately, there is no streamlined way of doing this in Citra. The best way to do this is to right-click the game in the game list and then select "Open Update Data Location" (if you don't see this option, then you don't have updates installed and can move on). You should be in a directory that ends with 0004000e/XXXXXXXX/content; make a note of what XXXXXXXX is, then go up two directories so you are now in the 0004000e directory. Delete the directory named after what you took note of before, then close and reopen Citra
 
 Assuming you picked the "CXI" option...
-6a. In Citra, select File -> Load File..., then load the CXI you created earlier
+1. In Citra, select File -> Load File..., then load the CXI you created earlier
 
 Assuming you picked the "LayeredFS" option...
-6b. In Citra, right-click the game in the game list and select "Open Mods Location"
-7b. Navigate to where you saved your LayeredFS directory; you should see a folder whose name consists of sixteen hexadecimal digits which vary depending on the game. Copy what's *within* the LayeredFS directory and paste it in the mod folder that you opened in the last step. You're doing it correctly if you're copying over a "romfs" directory and a file called "code.bin"
-8b. Double-click on the game in the game list to load the now-modified game
+1. In Citra, right-click the game in the game list and select "Open Mods Location"
+2. Navigate to where you saved your LayeredFS directory; you should see a folder whose name consists of sixteen hexadecimal digits which vary depending on the game. Copy what's *within* the LayeredFS directory and paste it in the mod folder that you opened in the last step. You're doing it correctly if you're copying over a "romfs" directory and a file called "code.bin"
+3. Double-click on the game in the game list to load the now-modified game
