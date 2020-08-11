@@ -1,0 +1,15 @@
+Here is a list of known issues with the randomizer, listed by game
+
+### Diamond/Pearl/Platinum
+- The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
+- The rotating Pokemon that appear in the Trophy Garden after talking with Mr. Backlot are not randomized.
+- When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
+
+### HeartGold/SoulSilver
+- When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
+
+### Black/White/Black2/White2
+- When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
+
+### Sun/Moon
+- Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. When randomizing Trainer Pokemon, these auras no longer function and become purely visual.
