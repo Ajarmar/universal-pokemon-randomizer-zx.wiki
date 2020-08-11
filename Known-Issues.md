@@ -5,15 +5,21 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
+### Ruby/Sapphire/Emerald/FireRed/LeafGreen
+- Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
+
 ### Diamond/Pearl/Platinum
 - The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
 - The rotating Pokemon that appear in the Trophy Garden after talking with Mr. Backlot are not randomized.
+- Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
 - When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
 
 ### HeartGold/SoulSilver
+- Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
 - When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
 
 ### Black/White/Black2/White2
+- Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
 - When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
 
 ### Sun/Moon
