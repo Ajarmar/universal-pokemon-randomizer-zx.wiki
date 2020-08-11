@@ -1,7 +1,8 @@
 Here is a list of known issues with the randomizer, listed by game.
 
-* [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
-* [HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#heartgoldsoulsilver)
+- [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
+- [HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#heartgoldsoulsilver)
+- [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 
 ### Diamond/Pearl/Platinum
 - The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
