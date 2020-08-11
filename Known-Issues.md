@@ -1,4 +1,6 @@
-Here is a list of known issues with the randomizer, listed by game
+Here is a list of known issues with the randomizer, listed by game.
+
+[Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
 
 ### Diamond/Pearl/Platinum
 - The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
