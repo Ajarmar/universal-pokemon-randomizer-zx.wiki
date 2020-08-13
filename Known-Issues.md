@@ -5,6 +5,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#heartgoldsoulsilver)
 - [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
+- [Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#ultra-sunultra-moon)
 
 ### Ruby/Sapphire/Emerald/FireRed/LeafGreen
 - Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
