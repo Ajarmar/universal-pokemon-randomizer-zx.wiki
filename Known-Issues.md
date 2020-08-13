@@ -25,3 +25,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### Sun/Moon
 - Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. When randomizing Trainer Pokemon, these auras no longer function and become purely visual.
+- When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
+
+### Ultra Sun/Ultra Moon
+- When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
