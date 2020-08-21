@@ -21,7 +21,7 @@ These are the primary formats that you'll see for 3DS games. **So long as your g
 
 If you click on the "Randomize (Save)" button when you've loaded a 3DS game, you'll see the following dialog:
 
-![Image of 3DS output dialog](https://i.imgur.com/GQQh7ja.png)
+![Image of 3DS output dialog](https://i.imgur.com/rD89q1C.png)
 
 The "CXI" option will output the game as a single CXI file; this file contains all the information necessary to run the game in an emulator. However, this file is *quite* large (it ranges from 1.67 GB for X/Y to 3.45 GB for Ultra Sun/Ultra Moon), so it can take a while to generate and can be difficult to share with others. The alternative is to create a LayeredFS directory; this is a directory that *only* contains the files necessary to randomize the game. You can think of it as a "patch directory" for the base game. A LayeredFS directory is significantly smaller than an equivalent CXI, and it can be used to run your randomized game both on an emulator and on a real 3DS with CFW.
 
