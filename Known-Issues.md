@@ -21,6 +21,8 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
 
 ### Black/White/Black2/White2
+- The prompt that appears after catching Reshiram/Zekrom in Black/White, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Reshiram/Zekrom is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
+- When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
 - Nincada is considered a split evolution, so turning on the "Follow Evolutions" setting for Pokemon Base Statistics or Pokemon Abilities will have no effect on the evolution that replaces Ninjask.
 - When evolutions are randomized, evolving Nincada with an empty party slot and a Poke Ball in your inventory will still produce a Shedinja as in the original game, despite the logs saying otherwise.
 
