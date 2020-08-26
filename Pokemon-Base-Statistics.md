@@ -143,7 +143,7 @@ When using "Similar Strength" settings for things like evolutions, Trainer Pokem
 
 1. Start with the initial viable pool of Pokemon. What this pool includes is dependent on the situation; for example, if randomizing evolutions with the "Same Typing" setting, it would be every Pokemon with the same EXP Curve as the base Pokemon (always applies when randomizing evolutions), sharing at least one type with the base Pokemon (applies when using the "Same Typing" setting). As such, the pool can be quite limited to begin with, depending on settings.
 2. From the pool, add every Pokemon that is within a 10% BST range from the original Pokemon to the "potential replacements" pool.
-3. If less than three candidates were found, expand the range by 5 percentage points and add every Pokemon within the new range to the "potential replacements" pool. Repeat this step until **one of the following** is true: at least three potential replacements have been found, **or** the range has been expanded at least three times and at least one potential replacement has been found.
+3. If less than three candidates have been found, expand the range by 5 percentage points and add every Pokemon within the new range to the "potential replacements" pool. Repeat this step until **one of the following** is true: at least three potential replacements have been found, **or** the range has been expanded at least three times and at least one potential replacement has been found.
 4. Pick a replacement at random from the "potential replacements" pool.
 
 The end result of this is that replacements _typically_ will be within a 10% BST range of the original Pokemon, but it may vary if the initial pool is too limited.
