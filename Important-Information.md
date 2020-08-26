@@ -1,0 +1,5 @@
+This page contains information that is recommended for everyone who uses the randomizer to read.
+
+## EXP Curves and Evolutions
+
+Experience (EXP) Curves are what determine how quickly a Pokemon levels up; there is a setting in the randomizer that can be used to standardize these for all Pokemon in a few different ways. However, EXP Curves have a less obvious side effect: **Pokemon can only evolve into Pokemon that have the same EXP Curve as themselves.** As such, standardizing EXP Curves will expand the pool of possible evolutions for all Pokemon (for some Pokemon, quite drastically - for example, [there are only 14 Pokemon with the Fluctuating EXP Curve,](https://bulbapedia.bulbagarden.net/wiki/Category:Pok%C3%A9mon_in_the_Fluctuating_experience_group) so their random evolution possibilities are **very** limited if EXP Curves are not standardized).
