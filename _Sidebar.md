@@ -1,4 +1,14 @@
+[**Important Information**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Important-Information)
+
+***
+
 [**Known Issues**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues)
+
+***
+
+[**Pokemon Base Statistics**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics)
+* [Updated Base Stats](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics#updated-base-stats)
+* [Similar Strength](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics#similar-strength)
 
 ***
 
@@ -8,6 +18,9 @@
 * [Make Evolutions Easier](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#make-evolutions-easier)
 
 ***
+
+[**Moves**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Moves)
+* [Updated Moves](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Moves#updated-moves)
 
 [**Movesets**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Movesets)
 * [Random (preferring same type)](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Movesets#random-preferring-same-type)
