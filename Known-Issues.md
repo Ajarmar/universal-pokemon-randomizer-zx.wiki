@@ -3,7 +3,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
 - [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
-- [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omegarubyalphasapphire)
+- [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-rubyalpha-sapphire)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 - [Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#ultra-sunultra-moon)
 
