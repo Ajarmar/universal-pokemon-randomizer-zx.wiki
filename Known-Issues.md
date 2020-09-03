@@ -15,10 +15,10 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - The prompt that appears after catching Reshiram/Zekrom in Black/White, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Reshiram/Zekrom is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
 
-## X/Y
+### X/Y
 - The prompt that appears after catching Xerneas/Yveltal in X/Y, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Xerneas/Yveltal is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 
-## Omega Ruby/Alpha Sapphire
+### Omega Ruby/Alpha Sapphire
 - The prompt that appears after catching Rayquaza, asking the player to move the caught Pokemon from the box to the party, does not work if Rayquaza is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 - Related to the above, Zinnia will always set the 4th move of the first Pokemon in your party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
 
