@@ -26,7 +26,7 @@ If you click on the "Randomize (Save)" button when you've loaded a 3DS game, you
 
 The "CXI" option will output the game as a single CXI file; this file contains all the information necessary to run the game in an emulator. However, this file is *quite* large (it ranges from 1.67 GB for X/Y to 3.45 GB for Ultra Sun/Ultra Moon), so it can take a while to generate and can be difficult to share with others. The alternative is to create a LayeredFS directory; this is a directory that *only* contains the files necessary to randomize the game. You can think of it as a directory full of "patches" to the original game. A LayeredFS directory is significantly smaller than an equivalent CXI, and it can be used to run your randomized game both on an emulator and on a real 3DS with CFW.
 
-## Working with 3DS game updates
+## 3DS game updates
 
 When a 3DS game is loaded in the randomizer, the Settings submenu will have new options to let you load a game update into the randomizer or unload a game update if one is currently loaded:
 
@@ -50,7 +50,7 @@ This will walk you through how to randomize a game and play it on your 3DS. This
 6. Insert your 3DS's SD card into your computer, then navigate to where you saved your LayeredFS directory; you should see a folder whose name consists of sixteen hexadecimal digits which vary depending on the game. Copy this directory and paste it to sdroot:/luma/titles
 7. Eject your 3DS's SD card from your computer and insert it back into your 3DS
 8. Turn on your 3DS and enter Luma configuration mode (this is usually done by holding Select while pressing Power). Ensure that "Enable game patching" is enabled [like so](https://i.imgur.com/9opQw1A.png), then press Start to save and reboot into the regular 3DS Home Menu.
-9. Because Universal Pokemon Randomizer ZX only supports the original v1.0 versions of the games at the time of this writing, you'll need to delete your game updates from your 3DS to ensure the randomizer works properly. To do this, open the Settings app, then select "Data Management". Select the "Nintendo 3DS" tile, then select "Downloadable Content" and find the update data for your desired game. [Here is an example](https://i.imgur.com/rkOaG1l.png) to give you an idea
+9. If you loaded a game update in the randomizer, make sure that your 3DS has the same version of that game update installed. The [Managing game updates on a 3DS](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates-on-a-3ds) section will help you with this.
 10. Return to the 3DS Home Menu and select your Pokemon game
 
 ## Guide for playing your randomized game on the Citra emulator
@@ -61,7 +61,7 @@ This will walk you through how to randomize a game and play it on the Citra emul
 2. Click on the "Open ROM" button and then select your decrypted 3DS game
 3. Adjust the settings to your liking
 4. Click on the "Randomize (Save)" button. You can select *either* the "CXI" or "LayeredFS" option in the 3DS Output Choice dialog. The former is easier to work with; the latter is smaller, faster to generate, and allows you to share the LayeredFS directory with your friends playing on real 3DS hardware
-5. Because Universal Pokemon Randomizer ZX only supports the original v1.0 versions of the games at the time of this writing, you'll need to delete your game updates from Citra to ensure the randomizer works properly. Unfortunately, there is no streamlined way of doing this in Citra. The best way to do this is to right-click the game in the game list and then select "Open Update Data Location" (if you don't see this option, then you don't have updates installed and can move on). You should be in a directory that ends with 0004000e/XXXXXXXX/content; make a note of what XXXXXXXX is, then go up two directories so you are now in the 0004000e directory. Delete the directory named after what you took note of before, then close and reopen Citra
+5. If you loaded a game update in the randomizer, make sure that Citra has the same version of that game update installed. The [Managing game updates in Citra](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates-in-citra) section will help you with this.
 
 Assuming you picked the "CXI" option...
 1. In Citra, select File -> Load File..., then load the CXI you created earlier
