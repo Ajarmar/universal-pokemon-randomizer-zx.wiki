@@ -20,7 +20,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### Omega Ruby/Alpha Sapphire
 - The prompt that appears after catching Rayquaza, asking the player to move the caught Pokemon from the box to the party, does not work if Rayquaza is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
-- Related to the above, Zinnia will always set the 4th move of the first Pokemon in your party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
+- Related to the above, Zinnia will always set the 4th move of the first Pokemon in the player's party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
 
 ### Sun/Moon
 - Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. When randomizing Trainer Pokemon, these auras no longer function and become purely visual.
