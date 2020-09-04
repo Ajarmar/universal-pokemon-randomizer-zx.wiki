@@ -34,6 +34,6 @@
 * [3DS game formats](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#3ds-game-formats)
 * [Changes to saving a ROM when working with 3DS games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#changes-to-saving-a-rom-when-working-with-3ds-games)
 * [3DS game updates](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#3ds-game-updates)
-* [Guide for playing your randomized game on a 3DS running CFW](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-playing-your-randomized-game-on-a-3ds-running-cfw)
 * [Guide for playing your randomized game on the Citra emulator](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-playing-your-randomized-game-on-the-citra-emulator)
+* [Guide for playing your randomized game on a 3DS running CFW](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-playing-your-randomized-game-on-a-3ds-running-cfw)
 * [Managing game updates](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates)
