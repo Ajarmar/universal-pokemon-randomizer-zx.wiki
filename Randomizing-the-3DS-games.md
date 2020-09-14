@@ -46,7 +46,7 @@ This will walk you through how to randomize a game and play it on the Citra emul
 2. Click on the "Open ROM" button and then select your decrypted 3DS game
 3. If desired, use Settings -> Load Game Update to load a game update for this game
 4. Adjust the settings to your liking
-5. Click on the "Randomize (Save)" button. If you didn't load a game update, you can select *either* the "CXI" or "LayeredFS" option in the 3DS Output Choice dialog. The former is easier to work with; the latter is smaller, faster to generate, and allows you to share the LayeredFS directory with your friends playing on real 3DS hardware. If you *did* load a game update, then you are required to output as a LayeredFS directory.
+5. Click on the "Randomize (Save)" button. If you didn't load a game update, you can select *either* the "CXI" or "LayeredFS" option in the 3DS Output Choice dialog. The former is easier to work with; the latter is smaller, faster to generate, and allows you to share the LayeredFS directory with your friends playing on real 3DS hardware. If you *did* load a game update, then you are required to output as a LayeredFS directory, and no choice will be provided to you.
 6. If you loaded a game update in the randomizer, make sure that Citra has the same version of that game update installed. If you did *not* load a game update, then make sure that Citra *also* does not have any game updates for the game installed. The [Managing game updates in Citra](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates-in-citra) section will help you with this. 
 
 Assuming you picked the "CXI" option...
@@ -65,7 +65,7 @@ This will walk you through how to randomize a game and play it on your 3DS. This
 2. Click on the "Open ROM" button and then select your decrypted 3DS game
 3. If desired, use Settings -> Load Game Update to load a game update for this game
 4. Adjust the settings to your liking
-5. Click on the "Randomize (Save)" button. If you did not provide a game update, select "LayeredFS" in the 3DS Output Choice dialog. If you *did* load a game update, then you are required to output as a LayeredFS directory.
+5. Click on the "Randomize (Save)" button. If you did not provide a game update, select "LayeredFS" in the 3DS Output Choice dialog. If you *did* load a game update, then you are required to output as a LayeredFS directory, and no choice will be provided to you.
 6. Select the directory on your computer in which you're like to save your LayeredFS directory and hit "Save"
 7. Insert your 3DS's SD card into your computer, then navigate to where you saved your LayeredFS directory; you should see a folder whose name consists of sixteen hexadecimal digits which vary depending on the game. Copy this directory and paste it to sdroot:/luma/titles
 8. Eject your 3DS's SD card from your computer and insert it back into your 3DS
