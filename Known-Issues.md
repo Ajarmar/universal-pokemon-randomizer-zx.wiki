@@ -1,6 +1,6 @@
 Here is a list of known issues with the randomizer, listed by game. If an issue appears on this page, that doesn't mean it will be ignored forever. It simply means it is an issue with the currently-released version of the randomizer.
 
-- [Diamond/Pearl/Platinum/HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinumheartgoldsoulsilver)
+- [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinumheartgoldsoulsilver)
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
 - [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
@@ -8,7 +8,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 - [Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#ultra-sunultra-moon)
 
-### Diamond/Pearl/Platinum/HeartGold/SoulSilver
+### All Gen 4 Games
 - When using the "Double Battle Mode" setting, many trainers (like rivals, gym leaders, Elite Four members, etc.) will not have the proper battle introduction or battle theme.
 
 ### Diamond/Pearl/Platinum
