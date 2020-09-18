@@ -11,7 +11,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 4 Games
 - When using the "Double Battle Mode" setting, many special trainers (like rivals, gym leaders, Elite Four members, etc.) will not have the proper battle introduction or battle theme.
-- (Needs confirmation in Platinum) When using the "Balance Shop Item Prices" setting, prices in the main item menu may appear incorrect; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs.
+- (Needs confirmation in Platinum) When using the "Balance Shop Item Prices" setting, prices in the shop item menu may appear incorrect; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs.
 
 ### All Gen 5 Games
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
