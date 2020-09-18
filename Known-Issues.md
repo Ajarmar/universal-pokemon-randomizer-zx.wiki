@@ -2,7 +2,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
-- [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
+- [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhite)
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
 - [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-rubyalpha-sapphire)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
@@ -15,9 +15,11 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
 - The rotating Pokemon that appear in the Trophy Garden after talking with Mr. Backlot are not randomized.
 
-### Black/White/Black2/White2
-- The prompt that appears after catching Reshiram/Zekrom in Black/White, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Reshiram/Zekrom is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
+### All Gen 5 Games
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
+
+### Black/White
+- The prompt that appears after catching Reshiram/Zekrom in Black/White, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Reshiram/Zekrom is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 
 ### X/Y
 - The prompt that appears after catching Xerneas/Yveltal in X/Y, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Xerneas/Yveltal is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
