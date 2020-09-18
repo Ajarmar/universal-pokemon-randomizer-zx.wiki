@@ -7,6 +7,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 - [Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#ultra-sunultra-moon)
 
+### Diamond/Pearl/Platinum/HeartGold/SoulSilver
+- When using the "Double Battle Mode" setting, many trainers (like rivals, gym leaders, Elite Four members, etc.) will not have the proper battle introduction or battle theme.
+
 ### Diamond/Pearl/Platinum
 - The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
 - The rotating Pokemon that appear in the Trophy Garden after talking with Mr. Backlot are not randomized.
