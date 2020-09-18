@@ -1,5 +1,6 @@
 Here is a list of known issues with the randomizer, listed by game. If an issue appears on this page, that doesn't mean it will be ignored forever. It simply means it is an issue with the currently-released version of the randomizer.
 
+- [Diamond/Pearl/Platinum/HeartGold/SoulSilver](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinumheartgoldsoulsilver)
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
 - [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhiteblack2white2)
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
