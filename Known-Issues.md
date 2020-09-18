@@ -30,7 +30,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - The prompt that appears after catching Xerneas/Yveltal in X/Y, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Xerneas/Yveltal is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 
 ### Omega Ruby/Alpha Sapphire
-- When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if spoken to before a battle; they will only produce the correct text if they "spot" the player.
+- When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
 - The prompt that appears after catching Rayquaza, asking the player to move the caught Pokemon from the box to the party, does not work if Rayquaza is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 - Related to the above, Zinnia will always set the 4th move of the first Pokemon in the player's party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
 
