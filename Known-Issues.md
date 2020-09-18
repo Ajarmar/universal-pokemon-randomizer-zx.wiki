@@ -1,12 +1,13 @@
 Here is a list of known issues with the randomizer, listed by game. If an issue appears on this page, that doesn't mean it will be ignored forever. It simply means it is an issue with the currently-released version of the randomizer.
 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
+- [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
+- [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
-- [Black/White/Black2/White2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhite)
+- [Black/White](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhite)
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
 - [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-rubyalpha-sapphire)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
-- [Ultra Sun/Ultra Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#ultra-sunultra-moon)
 
 ### All Gen 4 Games
 - When using the "Double Battle Mode" setting, many trainers (like rivals, gym leaders, Elite Four members, etc.) will not have the proper battle introduction or battle theme.
