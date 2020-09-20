@@ -2,6 +2,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
+- [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
 - [Black/White](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhite)
@@ -15,6 +16,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 5 Games
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
+
+### All Gen 6 Games
+- When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
@@ -30,7 +34,6 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - The prompt that appears after catching Xerneas/Yveltal in X/Y, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Xerneas/Yveltal is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 
 ### Omega Ruby/Alpha Sapphire
-- When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
 - The prompt that appears after catching Rayquaza, asking the player to move the caught Pokemon from the box to the party, does not work if Rayquaza is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
 - Related to the above, Zinnia will always set the 4th move of the first Pokemon in the player's party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
 
