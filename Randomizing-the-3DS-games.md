@@ -47,14 +47,14 @@ There are two important things to keep in mind when using game updates with the 
 
 ## Guide for playing your randomized CXI on the Citra emulator
 
-These steps below assume that you created a randomized CXI as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
+These steps below assume that you have a randomized CXI, created as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
 
 1. If you loaded a game update in the randomizer, make sure that Citra has the same version of that game update installed. If you did *not* load a game update, then make sure that Citra *also* does not have any game updates for the game installed. The [Managing game updates in Citra](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates-in-citra) section will help you with this.
 2. In Citra, select File -> Load File..., then load the CXI you created earlier
 
 ## Guide for playing your randomized LayeredFS directory on the Citra emulator
 
-These steps below assume that you created a randomized LayeredFS directory as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
+These steps below assume that you have a randomized LayeredFS directory, created as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
 
 1. If you loaded a game update in the randomizer, make sure that Citra has the same version of that game update installed. If you did *not* load a game update, then make sure that Citra *also* does not have any game updates for the game installed. The [Managing game updates in Citra](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#managing-game-updates-in-citra) section will help you with this.
 2. In Citra, right-click the game in the game list and select "Open Mods Location"
@@ -63,7 +63,7 @@ These steps below assume that you created a randomized LayeredFS directory as de
 
 ## Guide for playing your randomized LayeredFS directory on a 3DS running CFW
 
-These steps below assume you are running [Luma3DS](https://github.com/LumaTeam/Luma3DS) custom firmware and that you created a randomized LayeredFS directory as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
+These steps below assume you are running [Luma3DS](https://github.com/LumaTeam/Luma3DS) custom firmware and that you have a randomized LayeredFS directory, created as described in [this section](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#guide-for-creating-a-randomized-game).
 
 1. Insert your 3DS's SD card into your computer, then navigate to where you saved your LayeredFS directory; you should see a folder whose name consists of sixteen hexadecimal digits which vary depending on the game. Copy this directory and paste it to sdroot:/luma/titles
 2. Eject your 3DS's SD card from your computer and insert it back into your 3DS
