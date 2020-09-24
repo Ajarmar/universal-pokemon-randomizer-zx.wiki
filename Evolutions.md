@@ -308,3 +308,10 @@ In addition to lowering level evolutions, this setting also affects the followin
 **Only if Wild Pokemon are randomized:**
 
 * Pokemon that evolve by having another specific Pokemon in the party now evolve at level 35 instead. This affects Mantyke, and if "Change Impossible Evolutions" is used, Shelmet and Karrablast.
+
+## "Follow Evolutions" Settings
+
+For "Follow Evolutions" settings, traits will normally follow evolutions, but there are a few exceptional cases:
+
+* For split evolutions (one Pokemon having several different evolutions), traits will not follow to any of the evolutions. The reason for this is to make sure that the different evolutions are sufficiently different, while also preventing one evolution from being the "correct" one.
+* For duplicate evolutions (several Pokemon evolving into one Pokemon), traits will follow for **one** of the evolution chains. When randomizing evolutions, duplicate evolutions are avoided as much as possible, but they may occur sometimes.
