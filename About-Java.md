@@ -1,0 +1,15 @@
+## Java requirements
+
+The randomizer requires **Java 8 (or higher), 64-bit**. If you do not have 64-bit Java, you will not be able to start the launcher; without using the launcher, you will not be able to randomize 3DS games.
+
+You can check your Java version by opening a terminal window and typing `java -version`:
+
+![java -version output](https://i.imgur.com/sqzUsUk.png)
+
+If you run this command and it does _not_ say that you have a 64-bit VM, you will need to upgrade Java.
+
+## Java Downloads
+
+["Recommended" Java download](https://java.com/en/download/) (if this page does not explicitly state that it is the 64-bit version of Java, use the link below instead)
+
+[All Java downloads](https://java.com/en/download/manual.jsp) (make sure to pick 64-bit version and correct operating system)
