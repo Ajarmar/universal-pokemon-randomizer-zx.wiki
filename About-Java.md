@@ -6,7 +6,7 @@ You can check your Java version by opening a terminal window and typing `java -v
 
 ![java -version output](https://i.imgur.com/sqzUsUk.png)
 
-If you run this command and it does _not_ say that you have a 64-bit VM, you will need to upgrade Java.
+If you run this command and it does _not_ say that you have Java version 1.8 and a 64-bit VM, you will need to upgrade Java.
 
 ## Java Downloads
 
