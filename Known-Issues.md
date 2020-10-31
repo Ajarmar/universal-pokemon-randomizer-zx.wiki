@@ -4,14 +4,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
 - [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
-- [Diamond/Pearl/Platinum](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#diamondpearlplatinum)
-- [Black/White](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#blackwhite)
-- [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
-- [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-rubyalpha-sapphire)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
 ### All Gen 4 Games
-- When using the "Double Battle Mode" setting, many special trainers (like rivals, gym leaders, Elite Four members, etc.) will not have the proper battle introduction or battle theme.
 - When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear incorrect for items that cost more than 9,999 pokedollars; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs. Pressing A to select the item will show the correct price.
 
 ### All Gen 5 Games
@@ -23,19 +18,5 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
 
-### Diamond/Pearl/Platinum
-- The "Percentage Level Modifier" setting has no effect on Pokemon that appear from Honey Trees, rotating Pokemon in the Great Marsh, and Feebas squares in Mt. Coronet.
-- The rotating Pokemon that appear in the Trophy Garden after talking with Mr. Backlot are not randomized.
-
-### Black/White
-- The prompt that appears after catching Reshiram/Zekrom in Black/White, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Reshiram/Zekrom is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
-
-### X/Y
-- The prompt that appears after catching Xerneas/Yveltal in X/Y, asking the player if they want to move the caught Pokemon from the box to the party, does not work if Xerneas/Yveltal is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
-
-### Omega Ruby/Alpha Sapphire
-- The prompt that appears after catching Rayquaza, asking the player to move the caught Pokemon from the box to the party, does not work if Rayquaza is randomized. It will appear regardless of if the Pokemon is in the party or in the box, and if it is in the box, choosing to swap out a party Pokemon for it has no effect.
-- Related to the above, Zinnia will always set the 4th move of the first Pokemon in the player's party to Dragon Ascent after catching Rayquaza, regardless of what Pokemon is actually there.
-
 ### Sun/Moon
-- Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. When randomizing Trainer Pokemon, these auras no longer function and become purely visual.
+- Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. However, these auras only work on her first five Pokemon. If the Additional Pokemon setting gives her a sixth Pokemon, its aura will be purely visual and will not boost any of its stats.
