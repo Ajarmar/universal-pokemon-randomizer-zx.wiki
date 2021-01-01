@@ -20,6 +20,11 @@ If you run this command and it does _not_ say that you have Java version 1.8 and
 
 Check your antivirus (fill this in)
 
-### When I try to randomize the game, it fails and I see the following in my launcher-log.txt.
+### When I try to randomize the game, it fails and I see something like "Picked up _JAVA_OPTIONS: -Xmx512M" in launcher-log.txt.
 
-Environment variable thing (fill this in)
+This error indicates that you have an environment variable that overrides the amount of memory available to Java; you'll need at least 4 GB (4096 MB) to use the randomizer. To remove this environment variable on Windows, follow these steps:
+1. Hit the start button, then type "Edit the system environment variables" and select the option that looks like this:
+![](https://i.imgur.com/JeyH7g2.png)
+2. In the window that pops up, click on the "Environment Variables" button:
+![](https://i.imgur.com/FW896Fd.png)
+3. In either the user or system variables, you should find _JAVA_OPTIONS. You'll need to find and delete it. Just click on it and press "Delete".
