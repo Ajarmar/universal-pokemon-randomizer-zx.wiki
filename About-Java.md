@@ -16,10 +16,10 @@ If you run this command and it does _not_ say that you have Java version 1.8 and
 
 ## Troubleshooting
 
-# When I try to launch the launcher, nothing happens, and there is no launcher-log.txt.
+### When I try to launch the launcher, nothing happens, and there is no launcher-log.txt.
 
 Check your antivirus (fill this in)
 
-# When I try to randomize the game, it fails and I see the following in my launcher-log.txt.
+### When I try to randomize the game, it fails and I see the following in my launcher-log.txt.
 
 Environment variable thing (fill this in)
