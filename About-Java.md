@@ -13,3 +13,13 @@ If you run this command and it does _not_ say that you have Java version 1.8 and
 ["Recommended" Java download](https://java.com/en/download/) (if this page does not explicitly state that it is the 64-bit version of Java, use the link below instead)
 
 [All Java downloads](https://java.com/en/download/manual.jsp) (make sure to pick 64-bit version and correct operating system)
+
+## Troubleshooting
+
+# When I try to launch the launcher, nothing happens, and there is no launcher-log.txt.
+
+Check your antivirus (fill this in)
+
+# When I try to randomize the game, it fails and I see the following in my launcher-log.txt.
+
+Environment variable thing (fill this in)
