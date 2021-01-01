@@ -18,7 +18,7 @@ If you run this command and it does _not_ say that you have Java version 1.8 and
 
 ### When I try to launch the launcher, nothing happens, and there is no launcher-log.txt.
 
-Check your antivirus (fill this in)
+While this is not guaranteed to fix your issue, try seeing if your antivirus is interfering with the launcher. Either turn it off entirely or just make sure it's disabled for launcher.jar and try again.
 
 ### When I try to randomize the game, it fails and I see something like "Picked up _JAVA_OPTIONS: -Xmx512M" in launcher-log.txt.
 
