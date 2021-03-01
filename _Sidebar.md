@@ -6,6 +6,10 @@
 
 ***
 
+[**About Java**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/About-Java)
+
+***
+
 [**Pokemon Base Statistics**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics)
 * [Updated Base Stats](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics#updated-base-stats)
 * [Similar Strength](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics#similar-strength)
