@@ -25,6 +25,11 @@
 
 ***
 
+[**Static Pokemon**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon)
+* [Limit Main-Game Legendaries](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#limit-main-game-legendaries)
+
+***
+
 [**Moves**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Moves)
 * [Updated Moves](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Moves#updated-moves)
 
