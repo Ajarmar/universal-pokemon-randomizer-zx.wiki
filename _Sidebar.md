@@ -20,6 +20,7 @@
 * [Always Changed Evolutions](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#always-changed-evolutions)
 * [Change Impossible Evolutions](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#change-impossible-evolutions)
 * [Make Evolutions Easier](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#make-evolutions-easier)
+* [Remove Time-Based Evolutions](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#remove-time-based-evolutions)
 * ["Follow Evolutions" Settings](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Evolutions#follow-evolutions-settings)
 
 ***
