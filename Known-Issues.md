@@ -3,6 +3,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
 - [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
+- [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-ruby-alpha-sapphire)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
@@ -10,10 +11,14 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear incorrect for items that cost more than 9,999 pokedollars; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs. Pressing A to select the item will show the correct price.
 
 ### All Gen 5 Games
+- When using "Percentage Level Modifier" for Static Pokemon, the fake Pokéball encounters (Foongus and Amoongus in the unrandomized game) will *not* have their levels affected by this setting.
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
 
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
+
+### Omega Ruby/Alpha Sapphire
+- Neither the Hoenn Pokedex nor the National Dex can be opened unless you have caught something that is in the Hoenn Pokedex.
 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
