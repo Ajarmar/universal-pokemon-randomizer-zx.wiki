@@ -2,26 +2,20 @@
 
 Following are the legendary Pokemon that are changed by this setting, listed by game.
 
-### Ruby
-- Groudon
+* [Ruby/Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#rubysapphire)
+* [Diamond/Pearl](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#diamondpearl)
 
-### Sapphire
-- Kyogre
+### Ruby/Sapphire
+- Groudon/Kyogre
 
-### Diamond
-- Dialga
-
-### Pearl
-- Palkia
+### Diamond/Pearl
+- Dialga/Palkia
 
 ### Platinum
 - Giratina
 
-### HeartGold
-- Ho-Oh
-
-### SoulSilver
-- Lugia
+### HeartGold/SoulSilver
+- Ho-Oh/Lugia
 
 ### Black/White
 - Reshiram
@@ -32,25 +26,15 @@ Following are the legendary Pokemon that are changed by this setting, listed by 
 - Terrakion
 - Virizion
 
-### X
-- Xerneas
+### X/Y
+- Xerneas/Yveltal
 
-### Y
-- Yveltal
+### Omega Ruby/Alpha Sapphire
+- Latios/Latias
+- Groudon/Kyogre
 
-### Omega Ruby
-- Latios
-- Groudon
-
-### Alpha Sapphire
-- Latias
-- Kyogre
-
-### Sun
-- Solgaleo
-
-### Moon
-- Lunala
+### Sun/Moon
+- Solgaleo/Lunala
 
 ### Ultra Sun/Ultra Moon
 - Necrozma
