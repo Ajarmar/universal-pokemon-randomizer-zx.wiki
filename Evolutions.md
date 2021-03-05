@@ -309,9 +309,32 @@ In addition to lowering level evolutions, this setting also affects the followin
 
 * Pokemon that evolve by having another specific Pokemon in the party now evolve at level 35 instead. This affects Mantyke, and if "Change Impossible Evolutions" is used, Shelmet and Karrablast.
 
+## Remove Time-Based Evolutions
+
+Following are the evolutions changed by this setting:
+
+| Pokemon       | Evolution | Old Method                                | New Method               |
+|----------------------|-------------------|-------------------------------------------|--------------------------|
+| Eevee                | Espeon            | Level w/ high friendship during the day   | Sun Stone                |
+| Eevee                | Umbreon           | Level w/ high friendship during the night | Moon Stone               |
+| Gligar               | Gliscor           | Level w/ Razor Fang during the night      | Level w/ Razor Fang      |
+| Sneasel              | Weavile           | Level w/ Razor Claw during the night      | Level w/ Razor Claw      |
+| Budew                | Rosalia           | Level w/ high friendship during the day   | Level w/ high friendship |
+| Chingling            | Chimecho          | Level w/ high friendship during the night | Level w/ high friendship |
+| Happiny              | Chansey           | Level w/ Oval Stone during the day        | Level w/ Oval Stone      |
+| Riolu                | Lucario           | Level w/ high friendship during the day   | Level w/ high friendship |
+| Tyrunt               | Tyrantrum         | Level 39 during the day                   | Level 39                 |
+| Amaura               | Aurorus           | Level 39 during the night                 | Level 39                 |
+| Yungoos              | Gumshoos          | Level 20 during the day                   | Level 20                 |
+| Rockruff             | Lycanroc-Midday   | Level 25 during the day                   | Sun Stone                |
+| Rockruff             | Lycanroc-Midnight | Level 25 during the night                 | Moon Stone               |
+| Rockruff (USUM only) | Lycanroc-Dusk     | Level 25 during dusk                      | Dusk Stone               |
+| Rattata-Alola        | Raticate-Alola    | Level 20 during the night                 | Level 20                 |
+| Cubone (Gen 7 only)  | Marowak-Alola     | Level 28 during the night                 | Level 28                 |
+
 ## "Follow Evolutions" Settings
 
 For "Follow Evolutions" settings, traits will normally follow evolutions, but there are a few exceptional cases:
 
-* For split evolutions (one Pokemon having several different evolutions), traits will not follow to any of the evolutions. The reason for this is to make sure that the different evolutions are sufficiently different, while also preventing one evolution from being the "correct" one.
+* For split evolutions (one Pokemon having several different evolutions), most traits will not follow to any of the evolutions. The reason for this is to make sure that the different evolutions are sufficiently different, while also preventing one evolution from being the "correct" one. The only exceptions to this are TM/HM compatibility and move tutor compatibility, which *will* follow all branches of the split evolution.
 * For duplicate evolutions (several Pokemon evolving into one Pokemon), traits will follow for **one** of the evolution chains. When randomizing evolutions, duplicate evolutions are avoided as much as possible, but they may occur sometimes.
