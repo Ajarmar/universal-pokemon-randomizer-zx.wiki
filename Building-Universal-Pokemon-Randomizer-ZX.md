@@ -2,7 +2,7 @@ This page is to help aspiring developers learn how to build the randomizer; if y
 
 ## Setting up the project IntelliJ IDEA
 
-The main developers of this randomizer use IntelliJ IDEA to develop, build, and test the randomizer. Other Java IDEs may or may not work (they may have difficulties building the GUI), but IDEA is the only one that works for sure. The following steps assume you're using IDEA; you'll have to perform similar steps for other IDEs as well.
+The main developers of this randomizer use IntelliJ IDEA to develop, build, and test the randomizer. Other Java IDEs may or may not work (they may have difficulties building the GUI), but IDEA is the only one that works for sure. The following steps assume you're using IDEA:
 
 1. Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/). The free Community version is fine.
 2. Clone the randomizer's source code to your machine like so:
