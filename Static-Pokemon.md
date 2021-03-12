@@ -1,6 +1,11 @@
 ## Limit Main-Game Legendaries
 
-Following are the legendary Pokemon that are changed by this setting, listed by game.
+Under normal circumstances, "Similar Strength" settings start looking for replacements within a 10% BST range up and down (more information can be found [here](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Pokemon-Base-Statistics#similar-strength)). When this setting is activated, the following changes are made when randomizing the affected Pokemon:
+
+- The BST range expands only downwards, setting the upper BST limit to the BST of the original Pokemon.
+- The starting range is 20% instead of 10%.
+
+Following are the legendary Pokemon that are affected by this setting, listed by game.
 
 * [Ruby/Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#rubysapphire)
 * [Diamond/Pearl](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#diamondpearl)
@@ -21,6 +26,7 @@ Following are the legendary Pokemon that are changed by this setting, listed by 
 
 ### Platinum
 - Giratina
+  - Due to some limitations on what Giratina can be randomized into without softlocking the game, the feature is currently disabled in Platinum.
 
 ### HeartGold/SoulSilver
 - Ho-Oh/Lugia
