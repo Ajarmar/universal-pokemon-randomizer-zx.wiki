@@ -20,6 +20,8 @@ If you run this command and it does _not_ say that you have Java version 1.8 and
 
 While this is not guaranteed to fix your issue, try seeing if your antivirus is interfering with the launcher. Either turn it off entirely or just make sure it's disabled for launcher.jar and try again.
 
+If that *still* doesn't work, then try moving the entire randomizer folder to a different directory on your computer; Windows and macOS can sometimes prevent applications from writing files to certain locations.
+
 ### When I try to randomize the game, it fails and I see something like "Picked up _JAVA_OPTIONS: -Xmx512M" in launcher-log.txt.
 
 This error indicates that you have an environment variable that overrides the amount of memory available to Java; you'll need at least 4 GB (4096 MB) to use the randomizer. To remove this environment variable on Windows, follow these steps:
