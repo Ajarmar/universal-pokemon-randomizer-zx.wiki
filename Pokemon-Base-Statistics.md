@@ -151,7 +151,7 @@ The end result of this is that replacements _typically_ will be within a 10% BST
 In addition to the above process, a few other things are also taken into consideration:
 * When randomizing evolutions, duplicate evolutions (i.e. having more than one Pokemon evolve into the same Pokemon) are attempted to be avoided, by placing them in a separate "emergency replacements" pool. If no potential replacement is found after the range has been expanded twice, evolutions can be picked from the "emergency replacements" pool, allowing for duplicate evolutions.
 * When randomizing Trainer Pokemon with the "Even Distribution" setting, Pokemon that have been chosen fewer times than average are attempted to be picked from the "potential replacements" pool.
-* When randomizing Static Pokemon with the "Limit Musketeers" setting in Generation 5, the initial BST range for Cobalion, Virizion and Terrakion is 20% instead of 10% and only expands downwards.
+* When randomizing Static Pokemon with the "Limit Main-Game Legendaries" setting, the initial BST range for [the affected Pokemon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Static-Pokemon#limit-main-game-legendaries) is 20% instead of 10% and only expands downwards.
 
 ---
 
