@@ -3,7 +3,6 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
 - [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
-- [Omega Ruby/Alpha Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#omega-rubyalpha-sapphire)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
@@ -16,9 +15,6 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
-
-### Omega Ruby/Alpha Sapphire
-- Neither the Hoenn Pokedex nor the National Dex can be opened unless you have caught something that is in the Hoenn Pokedex.
 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
