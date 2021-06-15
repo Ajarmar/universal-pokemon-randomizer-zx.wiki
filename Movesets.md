@@ -19,6 +19,8 @@ This setting will randomize moves with the following probabilities:
 * 20% Pokemon's second type
 * 60% Random
 
+Additionally, due to some significant power imbalances between different types, this setting tries to balance the power a bit so that types with a lot of low-power/status moves aren't always going to be significantly weaker (and vice versa for types with a lot of high-power moves).
+
 ## Good Damaging Moves
 
 When using the "Force % of Good Damaging Moves" option, the following cases count as "Good Damaging Moves":
