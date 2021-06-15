@@ -76,6 +76,12 @@ Following are the moves that have been updated in each generation. Note that onl
     * PP: 5 -> 10
 * **Rock Smash**
     * Power: 20 -> 40
+* **Stockpile**
+    * PP: 10 -> 20
+* **Dive**
+    * Power: 60 -> 80
+* **Leaf Blade**
+    * Power: 70 -> 90
 
 ### Generation 5
 
