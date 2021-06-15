@@ -26,7 +26,6 @@ Following are the legendary Pokemon that are affected by this setting, listed by
 
 ### Platinum
 - Giratina
-  - Due to some limitations on what Giratina can be randomized into without softlocking the game, the feature is currently disabled in Platinum.
 
 ### HeartGold/SoulSilver
 - Ho-Oh/Lugia
