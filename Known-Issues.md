@@ -8,6 +8,11 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 4 Games
 - When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear incorrect for items that cost more than 9,999 pokedollars; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs. Pressing A to select the item will show the correct price.
+- Once a roaming Pokemon is spawned, any wild Pokemon of the same species will be treated, in some aspects, as that *same* roaming Pokemon. This has a variety of consequences, including:
+  - If you catch a wild Pokemon of the same species, the roaming Pokemon will also be considered as "caught" and will stop roaming.
+  - If you knock out a wild Pokemon of the same species, the roaming Pokemon will also be considered as "knocked out" and will stop roaming. In Platinum and HG/SS, you can get the Pokemon to roam again by beating the Elite Four.
+  - If you encounter a wild Pokemon of the same species and then run away, the current HP of the roaming Pokemon will be set to be the same as the current HP of the wild Pokemon.
+  - If you inflict a non-volatile status ailment (e.g., Paralysis) on a wild Pokemon of the same species and then run away, the roaming Pokemon will have that same status ailment inflicted upon it.
 
 ### All Gen 5 Games
 - When using "Percentage Level Modifier" for Static Pokemon, the fake Pokéball encounters (Foongus and Amoongus in the unrandomized game) will *not* have their levels affected by this setting.
