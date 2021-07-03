@@ -39,6 +39,11 @@
 
 ***
 
+[**Items**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items)
+* [Bad Items](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#bad-items)
+
+***
+
 [**Randomizing the 3DS games**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games)
 * [Intro](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#intro)
 * [Dumping your games from your 3DS](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Randomizing-the-3DS-games#dumping-your-games-from-your-3ds)
