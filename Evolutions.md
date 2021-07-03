@@ -2,7 +2,7 @@
 
 These evolutions are always changed, regardless of settings.
 
-* In Generation 5 onward, Feebas' Beauty evolution is completely removed (even in games where it is possible to perform it).
+* In Generation 5 onward, Feebas' Beauty evolution is completely removed, except in Omega Ruby/Alpha Sapphire.
 * In Generation 7, Rockruff can evolve into all of its evolutions regardless of game and ability - Midday Lycanroc during the day, Midnight Lycanroc during the night, and (in USUM only) Dusk Lycanroc during dusk.
 * In Ultra Sun/Ultra Moon, the alternate evolutions for Pikachu/Cubone/Exeggcute in Ultra Megalopolis are removed.
 
