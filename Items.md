@@ -2,14 +2,14 @@
 
 There are a variety of settings called "Ban Bad Items". When enabled, these settings will ban the following items, listed by game.
 
-* [Gen 2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-2)
-* [Gen 3](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-3)
-* [Gen 4](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-4)
-* [Gen 5](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-5)
-* [Gen 6](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-6)
-* [Gen 7](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#gen-7)
+* [Generation 2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-2)
+* [Generation 3](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-3)
+* [Generation 4](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-4)
+* [Generation 5](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-5)
+* [Generation 6](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-6)
+* [Generation 7](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-7)
 
-### Gen 2
+### Generation 2
 
 - Lucky Punch
 - Metal Powder
@@ -40,7 +40,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Music Mail
 - Mirage Mail
 
-### Gen 3
+### Generation 3
 
 - Orange Mail
 - Harbor Mail
@@ -99,7 +99,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 
-### Gen 4
+### Generation 4
 
 - Shoal Salt
 - Shoal Shell
@@ -189,7 +189,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 
-### Gen 5
+### Generation 5
 
 - Growth Mulch
 - Damp Mulch
@@ -251,7 +251,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Quick Powder
 - Pass Orb
 
-### Gen 6
+### Generation 6
 
 - Growth Mulch
 - Damp Mulch
@@ -326,7 +326,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Discount Coupon
 - Strange Souvenir
 
-### Gen 7
+### Generation 7
 
 - Growth Mulch
 - Damp Mulch
