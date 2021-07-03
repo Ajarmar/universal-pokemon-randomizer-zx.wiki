@@ -1,6 +1,6 @@
 ## Bad Items
 
-There are a variety of settings called "Ban Bad Items". When enabled, these settings will ban the following items, listed by game.
+There are a variety of settings called "Ban Bad Items". When enabled, these settings will ban the following items, listed by generation.
 
 * [Generation 2](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-2)
 * [Generation 3](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#generation-3)
