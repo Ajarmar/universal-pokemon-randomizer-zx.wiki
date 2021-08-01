@@ -19,7 +19,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
 - Once a roaming Pokemon is spawned, any wild Pokemon of the same species will be treated, in some aspects, as that *same* roaming Pokemon. This has a variety of consequences, including:
   - If you catch a wild Pokemon of the same species, the roaming Pokemon will also be considered as "caught" and will stop roaming.
-  - If you knock out a wild Pokemon of the same species, the roaming Pokemon will also be considered as "knocked out" and will stop roaming. In Platinum and HG/SS, you can get the Pokemon to roam again by beating the Elite Four.
+  - If you knock out a wild Pokemon of the same species, the roaming Pokemon will also be considered as "knocked out" and will stop roaming. You can get the Pokemon to roam again by beating the Elite Four.
   - If you encounter a wild Pokemon of the same species and then run away, the current HP of the roaming Pokemon will be set to be the same as the current HP of the wild Pokemon.
   - If you inflict a non-volatile status ailment (e.g., Paralysis) on a wild Pokemon of the same species and then run away, the roaming Pokemon will have that same status ailment inflicted upon it.
 
