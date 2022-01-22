@@ -3,6 +3,7 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
 - [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
+- [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
@@ -15,7 +16,6 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
   - If you inflict a non-volatile status ailment (e.g., Paralysis) on a wild Pokemon of the same species and then run away, the roaming Pokemon will have that same status ailment inflicted upon it.
 
 ### All Gen 5 Games
-- When using "Percentage Level Modifier" for Static Pokemon, the fake Pokéball encounters (Foongus and Amoongus in the unrandomized game) will *not* have their levels affected by this setting.
 - When using "Allow Alternate Formes" for Trainer Pokemon, alternate formes of Pokemon will have their base forme's ability. Other traits (base stats, typing, moves) are correct.
 - Once a roaming Pokemon is spawned, any wild Pokemon of the same species will be treated, in some aspects, as that *same* roaming Pokemon. This has a variety of consequences, including:
   - If you catch a wild Pokemon of the same species, the roaming Pokemon will also be considered as "caught" and will stop roaming.
@@ -25,6 +25,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
+
+### X/Y
+- The roaming Pokemon that appears in the wild after defeating the Elite Four will always appear in its base forme; if "Allow Alternate Formes" is selected while randomizing Static Pokemon, this can result in the Pokemon appearing as the "wrong" forme when roaming. When the roaming Pokemon comes to rest in the Sea Spirit's Den, it will appear in its "correct" forme.
 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
