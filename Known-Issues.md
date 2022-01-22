@@ -1,5 +1,6 @@
 Here is a list of known issues with the randomizer, listed by game. If an issue appears on this page, that doesn't mean it will be ignored forever. It simply means it is an issue with the currently-released version of the randomizer.
 
+- [FireRed/LeafGreen](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#fireredleafgreen)
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
 - [All Gen 5 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-5-games)
 - [All Gen 6 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-6-games)
