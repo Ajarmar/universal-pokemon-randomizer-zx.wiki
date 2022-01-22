@@ -7,6 +7,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
 
+### FireRed/LeafGreen
+- When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear incorrect for items that cost more than 9,999 pokedollars; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs. Pressing A to select the item will show the correct price.
+
 ### All Gen 4 Games
 - When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear incorrect for items that cost more than 9,999 pokedollars; for example, an item that costs 10,000 pokedollars may appear instead as "?000". This is purely a visual glitch, and does not affect how much the item actually costs. Pressing A to select the item will show the correct price.
 - Once a roaming Pokemon is spawned, any wild Pokemon of the same species will be treated, in some aspects, as that *same* roaming Pokemon. This has a variety of consequences, including:
