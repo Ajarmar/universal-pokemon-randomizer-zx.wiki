@@ -42,6 +42,12 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 
 ### Generation 3
 
+- Shoal Salt (FRLG only)
+- Shoal Shell (FRLG only)
+- Red Shard (FRLG only)
+- Blue Shard (FRLG only)
+- Yellow Shard (FRLG only)
+- Green Shard (FRLG only)
 - Orange Mail
 - Harbor Mail
 - Glitter Mail
