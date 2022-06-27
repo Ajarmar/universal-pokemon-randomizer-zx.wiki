@@ -88,6 +88,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Lansat Berry
 - Starf Berry
 - Enigma Berry
+- Soul Dew
 - Light Ball
 - Lucky Punch
 - Metal Powder
