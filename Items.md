@@ -168,9 +168,29 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 - Quick Powder
+- Red Apricorn (HG/SS only)
+- Blu Apricorn (HG/SS only)
+- Ylw Apricorn (HG/SS only)
+- Grn Apricorn (HG/SS only)
+- Pnk Apricorn (HG/SS only)
+- Wht Apricorn (HG/SS only)
+- Blk Apricorn (HG/SS only)
+- Fast Ball (HG/SS only)
+- Level Ball (HG/SS only)
+- Lure Ball (HG/SS only)
+- Heavy Ball (HG/SS only)
+- Love Ball (HG/SS only)
+- Friend Ball (HG/SS only)
+- Moon Ball (HG/SS only)
+- Sport Ball (HG/SS only)
+- Park Ball (HG/SS only)
 
 ### Generation 5
 
+- Red Shard (B/W only)
+- Blue Shard (B/W only)
+- Yellow Shard (B/W only)
+- Green Shard (B/W only)
 - Growth Mulch
 - Damp Mulch
 - Stable Mulch
@@ -229,6 +249,22 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 - Quick Powder
+- Red Apricorn
+- Blu Apricorn
+- Ylw Apricorn
+- Grn Apricorn
+- Pnk Apricorn
+- Wht Apricorn
+- Blk Apricorn
+- Fast Ball
+- Level Ball
+- Lure Ball
+- Heavy Ball
+- Love Ball
+- Friend Ball
+- Moon Ball
+- Sport Ball
+- Park Ball
 - Pass Orb
 
 ### Generation 6
