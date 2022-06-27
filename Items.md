@@ -269,6 +269,12 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 
 ### Generation 6
 
+- Shoal Salt (X/Y only)
+- Shoal Shell (X/Y only)
+- Red Shard (X/Y only)
+- Blue Shard (X/Y only)
+- Yellow Shard (X/Y only)
+- Green Shard (X/Y only)
 - Growth Mulch
 - Damp Mulch
 - Stable Mulch
@@ -327,6 +333,22 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 - Quick Powder
+- Red Apricorn
+- Blue Apricorn
+- Yellow Apricorn
+- Green Apricorn
+- Pink Apricorn
+- White Apricorn
+- Black Apricorn
+- Fast Ball
+- Level Ball
+- Lure Ball
+- Heavy Ball
+- Love Ball
+- Friend Ball
+- Moon Ball
+- Sport Ball
+- Park Ball
 - Pass Orb
 - Relic Copper
 - Relic Silver
