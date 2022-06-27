@@ -42,12 +42,12 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 
 ### Generation 3
 
-- Shoal Salt (FRLG only)
-- Shoal Shell (FRLG only)
-- Red Shard (FRLG only)
-- Blue Shard (FRLG only)
-- Yellow Shard (FRLG only)
-- Green Shard (FRLG only)
+- Shoal Salt (FR/LG only)
+- Shoal Shell (FR/LG only)
+- Red Shard (FR/LG only)
+- Blue Shard (FR/LG only)
+- Yellow Shard (FR/LG only)
+- Green Shard (FR/LG only)
 - Orange Mail
 - Harbor Mail
 - Glitter Mail
@@ -156,35 +156,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Watmel Berry
 - Durin Berry
 - Belue Berry
-- Occa Berry
-- Passho Berry
-- Wacan Berry
-- Rindo Berry
-- Yache Berry
-- Chople Berry
-- Kebia Berry
-- Shuca Berry
-- Coba Berry
-- Payapa Berry
-- Tanga Berry
-- Charti Berry
-- Kasib Berry
-- Haban Berry
-- Colbur Berry
-- Babiri Berry
-- Chilan Berry
-- Liechi Berry
-- Ganlon Berry
-- Salac Berry
-- Petaya Berry
-- Apicot Berry
-- Lansat Berry
-- Starf Berry
-- Enigma Berry
-- Micle Berry
-- Custap Berry
-- Jaboca Berry
-- Rowap Berry
+- Soul Dew
 - Light Ball
 - Lucky Punch
 - Metal Powder
@@ -195,6 +167,7 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Pink Scarf
 - Green Scarf
 - Yellow Scarf
+- Quick Powder
 
 ### Generation 5
 
