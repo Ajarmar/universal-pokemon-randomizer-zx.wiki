@@ -366,6 +366,13 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 
 ### Generation 7
 
+- Blue Flute
+- Yellow Flute
+- Red Flute
+- Black Flute
+- White Flute
+- Shoal Salt
+- Shoal Shell
 - Growth Mulch
 - Damp Mulch
 - Stable Mulch
@@ -424,6 +431,22 @@ There are a variety of settings called "Ban Bad Items". When enabled, these sett
 - Green Scarf
 - Yellow Scarf
 - Quick Powder
+- Red Apricorn
+- Blue Apricorn
+- Yellow Apricorn
+- Green Apricorn
+- Pink Apricorn
+- White Apricorn
+- Black Apricorn
+- Fast Ball
+- Level Ball
+- Lure Ball
+- Heavy Ball
+- Love Ball
+- Friend Ball
+- Moon Ball
+- Sport Ball
+- Park Ball
 - Pass Orb
 - Relic Copper
 - Relic Silver
