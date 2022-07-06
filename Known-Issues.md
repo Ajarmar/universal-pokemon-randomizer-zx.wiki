@@ -30,6 +30,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
   - If you knock out a wild Pokemon of the same species, the roaming Pokemon will also be considered as "knocked out" and will stop roaming. You can get the Pokemon to roam again by beating the Elite Four.
   - If you encounter a wild Pokemon of the same species and then run away, the current HP of the roaming Pokemon will be set to be the same as the current HP of the wild Pokemon.
   - If you inflict a non-volatile status ailment (e.g., Paralysis) on a wild Pokemon of the same species and then run away, the roaming Pokemon will have that same status ailment inflicted upon it.
+- When using the "Fastest Text" setting, some issues will occur.
+  - Some text boxes are not displayed properly (for example, the first few text boxes when a Pokemon is learning a new move, and the text boxes that appear when you're riding the Ferris Wheel in Nimbasa).
+  - In B/W only, at the beginning of Trainer battles, the text will be very fast instead of being instant. Under some circumstances, the text will stop being instant and instead just be very fast in other situations as well (for example, this can happen when the player's Pokemon is KO'd). This will fix itself after entering a new Trainer battle, making the text instant again.
 
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
