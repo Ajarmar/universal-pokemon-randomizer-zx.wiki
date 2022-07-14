@@ -1,5 +1,6 @@
 Here is a list of known issues with the randomizer, listed by game. If an issue appears on this page, that doesn't mean it will be ignored forever. It simply means it is an issue with the currently-released version of the randomizer.
 
+- [All Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#allgames)
 - [Ruby/Sapphire](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#rubysapphire)
 - [FireRed/LeafGreen](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#fireredleafgreen)
 - [All Gen 4 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-4-games)
@@ -8,6 +9,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 - [X/Y](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#xy)
 - [All Gen 7 Games](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#all-gen-7-games)
 - [Sun/Moon](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Known-Issues#sunmoon)
+
+### All Games
+- When using the "Random" setting under Pokemon Base Statistics, evolving a Pokemon into something with a lower base HP than it currently has can result in HP underflow, which can cause a variety of issues depending on the game. To prevent this underflow entirely, enable the "Follow Evolutions" setting for Pokemon Base Statistics. To mitigate these underflows *without* enabling "Follow Evolutions", make sure that a Pokemon is at high health before evolving them. If an underflow *does* occur, healing at a Pokemon Center will fix it in every game.
 
 ### Ruby/Sapphire
 - When using the "Balance Shop Item Prices" setting, prices in the shop item menu will appear slightly glitchy for items that cost more than 9,999 pokedollars; the rightmost digit will be overlapping with the menu's edge. This is purely a visual glitch, and does not affect how much the item actually costs.
