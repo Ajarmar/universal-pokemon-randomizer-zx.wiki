@@ -43,12 +43,14 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
 
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
+- When evolutions are randomized, it is possible, under very rare circumstances, for a Pokemon other than Nincada to create an "extra" Pokemon in your party if you have an empty party spot and a Poke Ball in your inventory. Specifically, this can happen if Nincada's "Ninjask evolution" is a Pokemon that was also used for another evolution. For example, if Sandile evolves into Dugtrio, and Nincada evolves into Dugtrio and Anorith, then evolving Sandile under the right conditions will add an Anorith to your party.
 
 ### X/Y
 - The roaming Pokemon that appears in the wild after defeating the Elite Four will always appear in its base forme; if "Allow Alternate Formes" is selected while randomizing Static Pokemon, this can result in the Pokemon appearing as the "wrong" forme when roaming. When the roaming Pokemon comes to rest in the Sea Spirit's Den, it will appear in its "correct" forme.
 
 ### All Gen 7 Games
 - When the "Rival Carries Starter Through Game" and "Random Shiny Trainer Pokemon" settings are used simultaneously, the rival's starter can occasionally become shiny when it wasn't shiny before or vice versa.
+- When evolutions are randomized, it is possible, under very rare circumstances, for a Pokemon other than Nincada to create an "extra" Pokemon in your party if you have an empty party spot and a Poke Ball in your inventory. Specifically, this can happen if Nincada's "Ninjask evolution" is a Pokemon that was also used for another evolution, or a Pokemon whose alternate forme was used for another evolution. For example, if Sandile evolves into Alolan Dugtrio, and Nincada evolves into Dugtrio and Anorith, then evolving Sandile under the right conditions will add an Anorith to your party.
 
 ### Sun/Moon
 - Lusamine's Pokemon have auras which boost their stats during the battle against her in Ultra Space. However, these auras only work on her first five Pokemon. If the Additional Pokemon setting gives her a sixth Pokemon, its aura will be purely visual and will not boost any of its stats.
