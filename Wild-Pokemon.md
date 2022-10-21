@@ -1,6 +1,6 @@
 ## Minimum Catch Rate Odds
 
-This page describes the minimum odds for catching any given Pokemon when the "Set Minimum Catch Rate" setting is enabled. This setting has a slider that lets you select various "levels"; as the level increases, the minimum odds of catching any given Pokemon also increases.
+This section describes the minimum odds for catching any given Pokemon when the "Set Minimum Catch Rate" setting is enabled. This setting has a slider that lets you select various "levels"; as the level increases, the minimum odds of catching any given Pokemon also increases.
 
 ### Notes
 - These odds assume that you are using a standard Poke Ball on a wild Pokemon that is not afflicted with any status ailment. If you are using a different ball, or you have inflicted a status ailment, then these odds should be multiplied by the appropriate amount.
