@@ -39,12 +39,13 @@
 
 ***
 
-[**Items**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items)
-* [Bad Items](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#bad-items)
+[**Wild Pokemon**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Wild-Pokemon)
+* [Minimum Catch Rate Odds](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Wild-Pokemon#minimum-catch-rate-odds)
 
 ***
 
-[**Minimum Catch Rate Odds**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Minimum-Catch-Rate-Odds)
+[**Items**](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items)
+* [Bad Items](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/wiki/Items#bad-items)
 
 ***
 
