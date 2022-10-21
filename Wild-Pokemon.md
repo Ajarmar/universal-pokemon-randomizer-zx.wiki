@@ -1,3 +1,5 @@
+## Minimum Catch Rate Odds ##
+
 This page describes the minimum odds for catching any given Pokemon when the "Set Minimum Catch Rate" setting is enabled. This setting has a slider that lets you select various "levels"; as the level increases, the minimum odds of catching any given Pokemon also increases.
 
 ### Notes ###
