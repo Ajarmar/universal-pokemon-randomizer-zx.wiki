@@ -3,7 +3,7 @@ This page describes the minimum odds for catching any given Pokemon when the "Se
 ### Notes ###
 - These odds assume that you are using a standard Poke Ball on a wild Pokemon that is not afflicted with any status ailment. If you are using a different ball, or you have inflicted a status ailment, then these odds should be multiplied by the appropriate amount.
 - These odds are the *minimum* odds for catching any given Pokemon. Depending on which level you select, certain Pokemon may have higher odds than what is listed in these tables. For level 4, however, all Pokemon will have the same odds.
-- For the Generation 1 and Generation 2 games, the maximum HP of the wild Pokemon influences the odds of catching them. For the values listed in the table below, a base HP stat of 45 was used to compute these odds.
+- For the Generation 1 and Generation 2 games, the maximum HP of the wild Pokemon influences the odds of catching it. For the values listed in the table below, a base HP stat of 45 was used to compute these odds.
 
 ### Level 1 ####
 |**Games**   |**Odds (non-legendary, full health)**|**Odds (non-legendary, 1 HP)**|**Odds (legendary, full health)**|**Odds (legendary, 1 HP)**|
