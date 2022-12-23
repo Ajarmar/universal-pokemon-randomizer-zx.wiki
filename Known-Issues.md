@@ -41,6 +41,9 @@ Here is a list of known issues with the randomizer, listed by game. If an issue 
   - Some text boxes are not displayed properly (for example, the first few text boxes when a Pokemon is learning a new move, and the text boxes that appear when you're riding the Ferris Wheel in Nimbasa).
   - In B/W only, at the beginning of Trainer battles, the text will be very fast instead of being instant. Under some circumstances, the text will stop being instant and instead just be very fast in other situations as well (for example, this can happen when the player's Pokemon is KO'd). This will fix itself after entering a new Trainer battle, making the text instant again.
 
+### Black 2/White 2
+- When randomizing wild Pokemon, the Pokedex's Habitat mode will not be updated to reflect the new wild Pokemon spawns.
+
 ### All Gen 6 Games
 - When using the "Double Battle Mode" setting, trainers who are fought as single battles in the original game will say incorrect text when spoken to after a battle. Additionally, these trainers will *also* say incorrect text if a battle is initiated by speaking with them; they will only produce the correct text if they "spot" the player.
 - When evolutions are randomized, it is possible, under very rare circumstances, for a Pokemon other than Nincada to create an "extra" Pokemon in your party if you have an empty party spot and a Poke Ball in your inventory. Specifically, this can happen if Nincada's "Ninjask evolution" is a Pokemon that was also used for another evolution. For example, if Sandile evolves into Dugtrio, and Nincada evolves into Dugtrio and Anorith, then evolving Sandile under the right conditions will add an Anorith to your party.
